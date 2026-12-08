@@ -3,5 +3,14 @@ name = "overwatch2hacksnet"
 compatibility_date = "2025-01-01"
 pages_build_output_dir = "dist"
 
+# Used when Pages reads build settings from the repo (Git integration).
+[build]
+command = "npm run deploy"
+cwd = "."
+
+[build.environment]
+NODE_VERSION = "22"
+NODE_OPTIONS = "--max-old-space-size=8192"
+
 [vars]
 # Optional: set INDEXNOW_KEY in the Cloudflare dashboard under Settings → Environment variables.

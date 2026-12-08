@@ -28,7 +28,7 @@ In **Workers & Pages → your project → Settings → Builds**:
 | **Build command** | `npm run deploy` |
 | **Build output directory** | `dist` |
 | **Root directory** | `/` |
-| **Environment variable** | `NODE_VERSION` = `22` |
+| **Environment variables** | `NODE_VERSION` = `22`, `NODE_OPTIONS` = `--max-old-space-size=8192` |
 
 The repo includes `wrangler.toml` with `pages_build_output_dir = "dist"` and `.node-version` for Node 22.
 

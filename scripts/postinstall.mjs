@@ -13,7 +13,7 @@ async function main() {
 
   const result = spawnSync('npm', ['rebuild', 'sharp', '--foreground-scripts'], {
     stdio: 'inherit',
-    shell: true,
+    shell: process.platform === 'win32',
   });
 
   if (result.status !== 0) {

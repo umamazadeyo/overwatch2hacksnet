@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Local dev with a larger Node heap — use: npm run dev:local
+ * Local dev with a larger Node heap — use: npm run dev
  */
 import { spawn } from 'node:child_process';
 

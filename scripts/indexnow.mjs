@@ -35,15 +35,21 @@ const payload = {
   urlList,
 };
 
-const response = await fetch('https://api.indexnow.org/indexnow', {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json; charset=utf-8' },
-  body: JSON.stringify(payload),
-});
+try {
+  const response = await fetch('https://api.indexnow.org/indexnow', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json; charset=utf-8' },
+    body: JSON.stringify(payload),
+  });
 
-if (response.ok) {
-  console.log(`IndexNow: submitted ${urlList.length} URL(s) (HTTP ${response.status}).`);
-} else {
-  const body = await response.text();
-  console.warn(`IndexNow: ping failed HTTP ${response.status}: ${body.slice(0, 200)}`);
+  if (response.ok) {
+    console.log(`IndexNow: submitted ${urlList.length} URL(s) (HTTP ${response.status}).`);
+  } else {
+    const body = await response.text();
+    console.warn(`IndexNow: ping failed HTTP ${response.status}: ${body.slice(0, 200)}`);
+  }
+} catch (err) {
+  console.warn('IndexNow: skipped (network error).', err?.message ?? err);
 }
+
+process.exit(0);

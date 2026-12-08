@@ -17,7 +17,7 @@ const skipOptimize =
 
 const env = {
   ...process.env,
-  NODE_OPTIONS: [process.env.NODE_OPTIONS, '--max-old-space-size=4096'].filter(Boolean).join(' ').trim(),
+  NODE_OPTIONS: [process.env.NODE_OPTIONS, '--max-old-space-size=8192'].filter(Boolean).join(' ').trim(),
 };
 
 function run(label, command, args) {
