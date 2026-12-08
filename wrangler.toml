@@ -1,16 +1,25 @@
-# Cloudflare Pages — https://developers.cloudflare.com/pages/configuration/build-configuration/
+# Cloudflare Worker + static assets (workers.dev and custom domains)
+# Build first: npm run build — then: npm run deploy:worker
 name = "overwatch2hacksnet"
+main = "worker/index.ts"
 compatibility_date = "2025-01-01"
-pages_build_output_dir = "dist"
 
-# Used when Pages reads build settings from the repo (Git integration).
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+html_handling = "force-trailing-slash"
+not_found_handling = "404-page"
+
 [build]
-command = "npm run deploy"
+command = "npm run build"
 cwd = "."
 
 [build.environment]
 NODE_VERSION = "22"
 NODE_OPTIONS = "--max-old-space-size=8192"
+
+# Pages Git integration (if you use *.pages.dev instead of Workers)
+pages_build_output_dir = "dist"
 
 [vars]
 # Optional: set INDEXNOW_KEY in the Cloudflare dashboard under Settings → Environment variables.

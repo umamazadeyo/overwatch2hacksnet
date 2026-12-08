@@ -18,7 +18,29 @@ npm run build
 npm run preview
 ```
 
-## Cloudflare Pages (first deploy)
+## Cloudflare (Workers — `*.workers.dev`)
+
+The live hostname `overwatch2hacksnet.*.workers.dev` is a **Worker**, not a bare static bucket. The default “Hello world” worker must be replaced by this repo’s **static assets** setup (`worker/index.ts` + `dist/`).
+
+From your machine (after `npx wrangler login`):
+
+```bash
+npm install
+npm run deploy:worker
+```
+
+In **Workers & Pages → overwatch2hacksnet → Settings → Builds** (Git-connected Worker):
+
+| Setting | Value |
+|--------|--------|
+| **Build command** | `npm run deploy:worker` |
+| **Deploy command** | *(leave empty — `wrangler deploy` runs in the build command)* |
+| **Root directory** | `/` |
+| **Environment variables** | `NODE_VERSION` = `22`, `NODE_OPTIONS` = `--max-old-space-size=8192` |
+
+Do **not** keep the dashboard’s default Worker script that returns “Hello world”; this repo’s `wrangler.toml` + `worker/index.ts` serve the Astro `dist/` output.
+
+## Cloudflare Pages (`*.pages.dev`, optional)
 
 In **Workers & Pages → your project → Settings → Builds**:
 
