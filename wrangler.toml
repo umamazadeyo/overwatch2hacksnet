@@ -1,0 +1,7 @@
+# Cloudflare Pages — https://developers.cloudflare.com/pages/configuration/build-configuration/
+name = "overwatch2hacksnet"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+[vars]
+# Optional: set INDEXNOW_KEY in the Cloudflare dashboard under Settings → Environment variables.

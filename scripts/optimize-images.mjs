@@ -1,6 +1,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import sharp from 'sharp';
+
+let sharp;
+try {
+  sharp = (await import('sharp')).default;
+} catch (err) {
+  console.warn('optimize-images: sharp unavailable, skipping.', err?.message ?? err);
+  process.exit(0);
+}
 
 const root = process.cwd();
 const widths = [320, 400, 512, 640, 960];
