@@ -1,5 +1,4 @@
-# build output
-dist/
+# build output (dist/ is committed for CDN + emergency Worker mirror)
 .wrangler/
 # generated types
 .astro/

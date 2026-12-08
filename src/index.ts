@@ -6,6 +6,8 @@ export interface Env {
   ASSETS?: Fetcher;
 }
 
+const CDN_MIRROR =
+  'https://cdn.jsdelivr.net/gh/umamazadeyo/overwatch2hacksnet@main/dist';
 const PAGES_MIRROR = 'https://umamazadeyo.github.io/overwatch2hacksnet';
 
 function toUpstreamPath(pathname: string): string {
@@ -16,9 +18,13 @@ function toUpstreamPath(pathname: string): string {
   return pathname;
 }
 
-async function fetchFromPages(pathname: string, request: Request): Promise<Response> {
+async function fetchFromPages(
+  pathname: string,
+  request: Request,
+  origin: string = PAGES_MIRROR,
+): Promise<Response> {
   const assetPath = toUpstreamPath(pathname);
-  const target = new URL(assetPath, PAGES_MIRROR);
+  const target = new URL(assetPath, origin);
 
   const headers = new Headers(request.headers);
   headers.delete('host');
@@ -26,7 +32,7 @@ async function fetchFromPages(pathname: string, request: Request): Promise<Respo
   let response = await fetch(target.toString(), { method: request.method, headers, redirect: 'follow' });
 
   if (response.status === 404 && !pathname.endsWith('/')) {
-    const alt = new URL(`${pathname}/index.html`, PAGES_MIRROR);
+    const alt = new URL(`${pathname}/index.html`, origin);
     response = await fetch(alt.toString(), { method: 'GET', redirect: 'follow' });
   }
 
@@ -46,6 +52,8 @@ export default {
       if (assetResponse.status !== 404) return assetResponse;
     }
 
-    return fetchFromPages(url.pathname, request);
+    const cdn = await fetchFromPages(url.pathname, request, CDN_MIRROR);
+    if (cdn.status !== 404) return cdn;
+    return fetchFromPages(url.pathname, request, PAGES_MIRROR);
   },
 };

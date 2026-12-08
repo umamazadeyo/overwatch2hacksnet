@@ -12,6 +12,7 @@
     "deploy": "npm run build",
     "deploy:worker": "wrangler deploy",
     "deploy:live": "npm run build && wrangler deploy",
+    "deploy:token": "node scripts/wrangler-deploy.mjs",
     "postinstall": "node scripts/postinstall.mjs",
     "preview": "astro preview --host 0.0.0.0",
     "start": "node scripts/serve.mjs",

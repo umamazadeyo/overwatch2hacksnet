@@ -1,0 +1,1 @@
+var i={disconnect(){},flush(){}};function c({attributeFilter:e=[],onChange:r,root:o}){if(typeof MutationObserver>"u")return i;let t=!1;const n=new MutationObserver(s=>{t||r(s)});return n.observe(o,{attributeFilter:e.length>0?e:void 0,attributes:e.length>0,childList:!0,subtree:!0}),{disconnect(){t||(t=!0,n.disconnect())},flush(){n.takeRecords()}}}export{c as t};
