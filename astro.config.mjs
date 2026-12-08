@@ -3,8 +3,11 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import { sitemapSerialize } from './src/config/sitemap.ts';
 
+const githubPages = process.env.GITHUB_PAGES === '1' || process.env.GITHUB_PAGES === 'true';
+
 export default defineConfig({
-  site: 'https://dotacheats.com',
+  site: githubPages ? 'https://umamazadeyo.github.io' : 'https://dotacheats.com',
+  base: githubPages ? '/overwatch2hacksnet' : undefined,
   trailingSlash: 'always',
   redirects: {
     '/cheats/': '/products/dota-2-cheats/',
