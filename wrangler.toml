@@ -1,12 +1,12 @@
-# Cloudflare Worker + static assets (workers.dev and custom domains)
-# Build first: npm run build — then: npm run deploy:worker
+# Static Astro site on Cloudflare Workers (replaces dashboard "Hello world" script).
+# Deploy: npx wrangler deploy   (builds via [build] below, then uploads dist/)
 name = "overwatch2hacksnet"
-main = "worker/index.ts"
 compatibility_date = "2025-01-01"
+workers_dev = true
 
+# No `main` — assets-only Worker (see Cloudflare Astro static guide).
 [assets]
 directory = "./dist"
-binding = "ASSETS"
 html_handling = "force-trailing-slash"
 not_found_handling = "404-page"
 
@@ -17,9 +17,4 @@ cwd = "."
 [build.environment]
 NODE_VERSION = "22"
 NODE_OPTIONS = "--max-old-space-size=8192"
-
-# Pages Git integration (if you use *.pages.dev instead of Workers)
-pages_build_output_dir = "dist"
-
-[vars]
-# Optional: set INDEXNOW_KEY in the Cloudflare dashboard under Settings → Environment variables.
+SKIP_IMAGE_OPTIMIZE = "true"

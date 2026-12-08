@@ -1,0 +1,42 @@
+# Publishes dist/ to overwatch2hacksnet.*.workers.dev (fixes stuck "Hello world").
+#
+# Add GitHub repo secrets (Settings → Secrets → Actions):
+#   CLOUDFLARE_API_TOKEN — Workers Scripts Edit + Account Read (or "Edit Cloudflare Workers" template)
+#   CLOUDFLARE_ACCOUNT_ID — Cloudflare dashboard → Workers → right sidebar Account ID
+name: Deploy Cloudflare Worker
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: cloudflare-overwatch2hacksnet
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site
+        run: npm run build
+        env:
+          CF_PAGES: '1'
+          SKIP_IMAGE_OPTIMIZE: 'true'
+
+      - name: Deploy Worker + assets
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy
