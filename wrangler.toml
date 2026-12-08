@@ -1,20 +1,10 @@
-# Static Astro site on Cloudflare Workers (replaces dashboard "Hello world" script).
-# Deploy: npx wrangler deploy   (builds via [build] below, then uploads dist/)
 name = "overwatch2hacksnet"
+main = "src/index.ts"
 compatibility_date = "2025-01-01"
 workers_dev = true
 
-# No `main` — assets-only Worker (see Cloudflare Astro static guide).
 [assets]
 directory = "./dist"
+binding = "ASSETS"
 html_handling = "force-trailing-slash"
 not_found_handling = "404-page"
-
-[build]
-command = "npm run build"
-cwd = "."
-
-[build.environment]
-NODE_VERSION = "22"
-NODE_OPTIONS = "--max-old-space-size=8192"
-SKIP_IMAGE_OPTIMIZE = "true"
