@@ -10,6 +10,34 @@ const CDN_MIRROR =
   'https://cdn.jsdelivr.net/gh/umamazadeyo/overwatch2hacksnet@main/dist';
 const PAGES_MIRROR = 'https://umamazadeyo.github.io/overwatch2hacksnet';
 
+const MIME: Record<string, string> = {
+  '.html': 'text/html; charset=utf-8',
+  '.htm': 'text/html; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.js': 'application/javascript; charset=utf-8',
+  '.mjs': 'application/javascript; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
+  '.svg': 'image/svg+xml',
+  '.webp': 'image/webp',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.gif': 'image/gif',
+  '.ico': 'image/x-icon',
+  '.woff2': 'font/woff2',
+  '.woff': 'font/woff',
+  '.webmanifest': 'application/manifest+json',
+  '.txt': 'text/plain; charset=utf-8',
+};
+
+function contentTypeForPath(path: string): string {
+  const dot = path.lastIndexOf('.');
+  if (dot === -1) return 'text/html; charset=utf-8';
+  const ext = path.slice(dot).toLowerCase();
+  return MIME[ext] ?? 'application/octet-stream';
+}
+
 function toUpstreamPath(pathname: string): string {
   if (pathname === '/' || pathname === '') return '/index.html';
   if (pathname.endsWith('/')) return `${pathname}index.html`;
@@ -23,8 +51,8 @@ async function fetchFromPages(
   request: Request,
   origin: string = PAGES_MIRROR,
 ): Promise<Response> {
-  const assetPath = toUpstreamPath(pathname);
-  const target = new URL(assetPath, origin);
+  let servedPath = toUpstreamPath(pathname);
+  const target = new URL(servedPath, origin);
 
   const headers = new Headers(request.headers);
   headers.delete('host');
@@ -32,14 +60,19 @@ async function fetchFromPages(
   let response = await fetch(target.toString(), { method: request.method, headers, redirect: 'follow' });
 
   if (response.status === 404 && !pathname.endsWith('/')) {
-    const alt = new URL(`${pathname}/index.html`, origin);
+    servedPath = `${pathname}/index.html`;
+    const alt = new URL(servedPath, origin);
     response = await fetch(alt.toString(), { method: 'GET', redirect: 'follow' });
   }
+
+  const outHeaders = new Headers(response.headers);
+  outHeaders.set('content-type', contentTypeForPath(servedPath));
+  outHeaders.delete('content-disposition');
 
   return new Response(response.body, {
     status: response.status,
     statusText: response.statusText,
-    headers: response.headers,
+    headers: outHeaders,
   });
 }
 
