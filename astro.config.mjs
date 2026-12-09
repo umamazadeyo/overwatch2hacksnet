@@ -16,6 +16,9 @@ export default defineConfig({
     '/cheats/elite/': '/products/overwatch-2-hacks/elite/',
     '/cheats/compare/': '/blog/overwatch-2-lite-vs-pro/',
     '/contact/': '/support/',
+    '/products/overwatch-2-hacks/ugc/': '/products/overwatch-2-hacks/',
+    '/products/overwatch-2-hacks/unlock-all/': '/products/overwatch-2-hacks/',
+    '/blog/overwatch-2-skin-changer-guide/': '/blog/overwatch-2-elite-tier-guide/',
   },
   compressHTML: true,
   prefetch: {

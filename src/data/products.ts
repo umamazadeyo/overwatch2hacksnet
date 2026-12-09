@@ -83,16 +83,6 @@ export const productRelatedBlogSlugs: Record<string, string[]> = {
     'overwatch-2-patch-day-checklist',
     'overwatch-2-external-cheat-software',
   ],
-  ugc: [
-    'overwatch-2-loader-troubleshooting',
-    'overwatch-2-hwid-utility-pc',
-    'how-to-buy-overwatch-2-hacks',
-  ],
-  'unlock-all': [
-    'overwatch-2-skin-changer-guide',
-    'overwatch-2-cheats-features-guide',
-    'overwatch-2-stream-overlay-setup',
-  ],
 };
 
 const productBase = '/products/overwatch-2-hacks/';
@@ -101,12 +91,12 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: '01',
     title: 'Review current status',
-    desc: 'Check the live banner on overwatch2hacks.net and Discord #status before purchase—especially after an Overwatch 2 client update.',
+    desc: 'Open overwatch2hacks.net and Discord #status. Make sure the build is online before you buy or launch—especially after a game update.',
   },
   {
     num: '02',
     title: 'Choose your access tier',
-    desc: 'Select Lite, Pro, Elite, or a utility that matches your goal. Review the feature list on each product page before checkout.',
+    desc: 'Pick Lite, Pro, or Elite. Read the feature list on each page before you pay.',
   },
   {
     num: '03',
@@ -209,29 +199,29 @@ const tierAbout: Record<string, ProductPage['about']> = {
   lite: [
     {
       type: 'p',
-      text: 'Overwatch 2 Lite is built for players who want ESP and wallhack first. Knowing enemy positions, ultimate charge, and health readouts wins more fights than guessing—Lite delivers that stack without aimbot modules.',
+      text: 'Lite is for players who only want to see enemies on screen. You get boxes, health, and ult info without aimbot.',
     },
-    { type: 'h2', text: 'Awareness-first tier' },
+    { type: 'h2', text: 'ESP only' },
     {
       type: 'p',
-      text: 'Lite skips aimbot and misc automation entirely. Your inputs stay yours while ESP, wallhack, and stream-friendly overlays keep you informed. Stream overlay modes hide ESP from common capture tools for content creators.',
+      text: 'No aimbot on Lite. You still aim yourself. Turn on stream mode if you record—ESP stays on your screen but not always on the recording.',
     },
   ],
   pro: [
     {
       type: 'p',
-      text: 'Overwatch 2 Pro is the sweet spot for competitive grinders. Aimbot, trigger assist, and smoothing sit on top of every Lite module—tune FOV and delay sliders using portal presets before your first ranked queue.',
+      text: 'Pro is Lite plus aimbot and trigger help. Most ranked players pick Pro when they want aim assist and ESP together.',
     },
-    { type: 'h2', text: 'Aimbot plus ESP combined' },
+    { type: 'h2', text: 'Aimbot + ESP' },
     {
       type: 'p',
-      text: 'Pro inherits Lite ESP and wallhack, then adds aimbot, trigger assist, per-hero profiles, and competitive presets. You see the fight before it starts and land shots with settings that stay readable at default portal values.',
+      text: 'Start with small FOV and higher smoothness from the default Pro preset. Use visible check so aimbot never locks through walls. Tweak per hero in Practice Range before ranked.',
     },
   ],
   elite: [
     {
       type: 'p',
-      text: 'Overwatch 2 Elite is the private build for operators who want the full suite—every Lite and Pro module, misc automation, Skin Changer, and priority patch delivery. Limited slots keep builds maintainable and patch cycles fast.',
+      text: 'Elite is the full package: every Lite and Pro module, extra misc tools, and faster updates. Slots are limited so the team can push fixes quickly after each game patch.',
     },
     { type: 'h2', text: 'Full OW2 hacks workflow' },
     {
@@ -270,7 +260,7 @@ const tierBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'Full suite and misc' },
     {
       type: 'p',
-      text: 'All Lite and Pro modules, misc automation, Skin Changer, full wallhack suite, and priority patch queue. Use Practice Range testing before competitive—Elite includes more toggles than Lite or Pro alone.',
+      text: 'All Lite and Pro modules, extra misc tools, and the full wallhack set. Test in Practice Range before ranked—Elite has more toggles than Lite or Pro.',
     },
     { type: 'h2', text: 'Availability' },
     {
@@ -291,30 +281,6 @@ const utilityBodies: Record<string, ProductPage['body']> = {
     {
       type: 'p',
       text: 'Restore point, driver cleanup, spoof application, cold reboot, identifier verification, then load conservative cheat profiles. Full checklist ships in the portal and in our HWID blog guide.',
-    },
-  ],
-  ugc: [
-    { type: 'h2', text: 'What UGC covers' },
-    {
-      type: 'p',
-      text: 'UGC (User Governance Control) is an account workflow utility for Battle.net appeals and recovery steps. Build custom workflows, automate repeatable tasks, and track case status from one dashboard.',
-    },
-    { type: 'h2', text: 'Realistic expectations' },
-    {
-      type: 'p',
-      text: 'UGC organizes evidence and follow-ups—it does not bypass platform review. Pair with HWID utility when hardware identifiers need rotation, or follow portal guidance for account recovery paths.',
-    },
-  ],
-  'unlock-all': [
-    { type: 'h2', text: 'Local preview only' },
-    {
-      type: 'p',
-      text: 'Cosmetics display on your client for testing and content creation. Other players in your lobby see your actual inventory, not preview skins.',
-    },
-    { type: 'h2', text: 'Included with Elite' },
-    {
-      type: 'p',
-      text: 'Skin Changer ships inside the Elite tier. Buy standalone here if you want cosmetic preview without full combat modules.',
     },
   ],
 };
@@ -343,8 +309,8 @@ const productContent: Record<
     overview: {
       title: 'Built around a clear Overwatch 2 awareness workflow',
       paragraphs: [
-        'Overwatch 2 Lite focuses on ESP, wallhack, ultimate tracking, and stream-friendly overlays—everything you need to read fights without aimbot modules. Settings are grouped in the portal so you can tune distance, colors, and capture modes before your first queue.',
-        'Lite is the entry path for Competitive and Quick Play players who want wallhack and ESP with minimal module sprawl. No aimbot, no misc bots—just readable overlays maintained every patch at overwatch2hacks.net.',
+        'Lite shows who is around you: boxes, HP, ult charge, and team colors. You set max distance and colors in your portal before you play.',
+        'Good first buy if you only want wallhack and ESP. No aimbot. We update Lite after each Overwatch 2 patch—check the site status banner before you launch.',
       ],
     },
   },
@@ -369,13 +335,13 @@ const productContent: Record<
     overview: {
       title: 'Built around a clear Overwatch 2 aimbot workflow',
       paragraphs: [
-        'Overwatch 2 Pro adds aimbot, trigger assist, and hero profiles on top of every Lite module. Smoothing, FOV, and activation keys live in one aimbot tab—tuned for competitive lobbies when you start with portal presets.',
-        'Pro is the most popular tier: enough assist for ranked and Quick Play without Elite slot limits. Per-hero profiles keep hitscan and projectile heroes separated so you are not fighting one global slider.',
+        'Pro adds aimbot and trigger help on top of everything in Lite. All sliders are in one aimbot tab—start with the ranked preset, then adjust FOV and smoothness.',
+        'Most players buy Pro for ranked. You can save one profile for hitscan and one for projectile heroes so you are not fighting one global slider.',
       ],
     },
   },
   elite: {
-    images: slide('gpAutoKill', 'gpFarmBot', 'gpSkinChanger'),
+    images: slide('gpAutoKill', 'gpFarmBot', 'gpHeroEsp'),
     goodToKnow: sharedGoodToKnow,
     limitations: sharedLimitations,
     systemRequirements: ow2SystemRequirements,
@@ -383,7 +349,6 @@ const productContent: Record<
       'All Lite + Pro modules',
       'Misc automation suite',
       'Full wallhack suite',
-      'Skin Changer',
       'Priority patch queue',
       'Direct dev Discord support',
       'Elite conservative presets',
@@ -394,8 +359,8 @@ const productContent: Record<
     overview: {
       title: 'Built around a full Overwatch 2 operator workflow',
       paragraphs: [
-        'Overwatch 2 Elite is the private build with misc automation, Skin Changer, full wallhack, and priority patch delivery. Every Lite and Pro module is included—no caps, no upsells inside the loader.',
-        'Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before competitive play. Check the status banner on overwatch2hacks.net before purchase.',
+        'Elite gives you Lite, Pro, extra misc tools, full wallhack, and updates first. One license—no extra upsells inside the loader.',
+        'Elite slots are limited so fixes ship fast after patches. Ask in Discord if you need help tuning safe starter settings before ranked. Check the status banner on overwatch2hacks.net before you buy.',
       ],
     },
   },
@@ -428,59 +393,6 @@ const productContent: Record<
       paragraphs: [
         'The HWID Spoofer helps Overwatch 2 players when hardware identifiers block a clean Battle.net login on one machine. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.',
         'Use this path when fresh accounts fail instantly on one PC but work elsewhere. After spoof, load a conservative cheat profile from overwatch2hacks.net before queuing Competitive.',
-      ],
-    },
-  },
-  ugc: {
-    images: slide('gpMapHack', 'gpHeroEsp', 'gpZoomHack'),
-    goodToKnow:
-      'Gather order email, Battle.net account details, and restriction screenshots before opening a ticket. UGC structures appeals—it does not bypass platform review.',
-    limitations:
-      'UGC does not guarantee account restoration. Results vary by case type. Some restrictions may require a new account path instead of appeal.',
-    systemRequirements: [
-      { icon: 'reqMailOrder', text: 'Order email used at checkout on overwatch2hacks.net.' },
-      { icon: 'reqShieldAccount', text: 'Account details and restriction notification if available.' },
-      { icon: 'reqWifiPortal', text: 'Internet access for Discord support and case dashboard.' },
-    ],
-    fullFeatures: [
-      'Custom appeal workflows',
-      'Restriction dispute automation',
-      'Case documentation templates',
-      'Status tracking dashboard',
-      'Identity verification guide',
-      'Evidence upload structure',
-      'Timeline tracker',
-      'Follow-up response templates',
-      'Multi-platform support',
-    ],
-    overview: {
-      title: 'Built around account recovery and appeal workflows',
-      paragraphs: [
-        'UGC (User Governance Control) helps you run structured appeal workflows and account recovery steps from the operator portal.',
-        'Build custom dispute paths, track case status, and rebuild your presence with restriction-management tools. Support walks you through each step via Discord when you need hands-on help.',
-      ],
-    },
-  },
-  'unlock-all': {
-    images: slide('gpSkinChanger', 'gpHeroEsp', 'gpMapHack'),
-    goodToKnow:
-      'Skin Changer previews cosmetics locally on your client. Other players in your lobby see your real inventory—not preview skins. Included with Elite tier.',
-    limitations:
-      'Local preview only—does not modify Battle.net store state. Other players cannot see previewed legendary or mythic skins.',
-    systemRequirements: ow2SystemRequirements,
-    fullFeatures: [
-      'Hero skin swap',
-      'Weapon skin preview',
-      'Spray & highlight preview',
-      'Loadout favorites export',
-      'Searchable cosmetic catalog',
-      'Elite bundle compatibility',
-    ],
-    overview: {
-      title: 'Built around a local cosmetic preview workflow',
-      paragraphs: [
-        'Skin Changer lets you browse hero skins, weapon finishes, and highlights locally in Overwatch 2—searchable catalog, favorites, and loadout export without modifying live Battle.net purchases.',
-        'Cosmetics display on your client for testing and content creation. Other players see your actual inventory, not preview skins. Included with Elite; available standalone for cosmetic preview without combat modules.',
       ],
     },
   },
@@ -585,6 +497,6 @@ export const productHub = {
   title: t.products.title,
   subtitle: t.products.subtitle,
   description:
-    'Overwatch 2 hacks tiers—Lite, Pro, Elite—plus HWID, UGC, and Skin Changer utilities for Battle.net PC.',
+    'Lite, Pro, and Elite overwatch 2 hacks for Battle.net PC, plus HWID tool when you need it.',
   buyUrl: checkoutPath('ow2'),
 };

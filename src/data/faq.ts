@@ -72,7 +72,7 @@ export const siteFaqs: SiteFaqItem[] = [
     q: 'Are the Overwatch 2 products compatible with Windows PC?',
     a: 'Review the compatibility information listed on each individual product page to identify the supported operating systems and requirements.',
     aHtml: `Each cheat tier and utility page lists system requirements—Overwatch 2 via Battle.net on supported 64-bit Windows 10 and Windows 11 builds. Open ${lite}, ${pro}, or ${elite} (or a utility page) and read the compatibility block before checkout.`,
-    scopes: ['lite', 'pro', 'elite', 'hwid-spoofer', 'ugc', 'unlock-all'],
+    scopes: ['lite', 'pro', 'elite', 'hwid-spoofer'],
   },
   {
     id: 'ow2-choose-between',
@@ -80,7 +80,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqWhichTierEsp',
     q: 'How do I choose between different OW2 cheat products?',
     a: 'Start by comparing the features, configuration options, and specifications of the available products. Select the product that most closely matches your requirements.',
-    aHtml: `Start on ${productsHub}: match awareness modules to ${lite}, gunfight assist to ${pro}, and the full misc plus Skin Changer bundle to ${elite}. Utilities such as HWID, UGC, and Skin Changer sit on the ${utilities} when you need them alongside OW2 cheats.`,
+    aHtml: `Start on ${productsHub}: ESP and wallhack on ${lite}, aimbot on ${pro}, everything on ${elite}. Need a hardware reset? Use ${utilities} for the HWID tool only.`,
   },
   {
     id: 'ow2-full-collection',
@@ -171,7 +171,6 @@ export const compareRows = [
   { feature: 'Competitive presets', icon: 'compareAbilityRadius' as const, lite: false, pro: true, elite: true },
   { feature: 'Misc automation suite', icon: 'compareAutoFarm' as const, lite: false, pro: false, elite: true },
   { feature: 'Full wallhack suite', icon: 'compareFullMapHack' as const, lite: false, pro: false, elite: true },
-  { feature: 'Skin Changer', icon: 'compareSkinChanger' as const, lite: false, pro: false, elite: true },
   { feature: 'Priority patch queue', icon: 'comparePriorityPatch' as const, lite: false, pro: false, elite: true },
   { feature: 'Direct dev Discord support', icon: 'compareDevSupport' as const, lite: false, pro: false, elite: true },
 ];

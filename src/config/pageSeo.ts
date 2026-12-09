@@ -38,16 +38,6 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     description:
       'PC hardware utility for players using overwatch 2 hacks—portal setup and checkout at overwatch2hacks.net.',
   },
-  '/products/overwatch-2-hacks/unlock-all/': {
-    title: 'Overwatch 2 Skin Changer Utility',
-    description:
-      'Cosmetic preview utility for Overwatch 2 PC—listed with overwatch 2 cheats and OW2 hack tiers.',
-  },
-  '/products/overwatch-2-hacks/ugc/': {
-    title: 'UGC Account Workflow Utility',
-    description:
-      'Account workflow tools for PC players—companion utilities alongside overwatch 2 cheat software products.',
-  },
   '/products/overwatch-2-hacks/utilities/': {
     title: 'OW2 Utilities | HWID, UGC & Skin Tools',
     description:
