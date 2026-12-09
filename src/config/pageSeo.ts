@@ -16,7 +16,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/products/overwatch-2-hacks/': {
     title: 'Buy Overwatch 2 Hacks | OW2 Cheats & Utilities',
     description:
-      'Buy overwatch 2 cheats and utilities—Lite ESP, Pro aimbot, Elite OW2 hacks, HWID tools, and skin preview at overwatch2hacks.net.',
+      'Buy overwatch 2 cheats and utilities—ESP, aimbot, wallhack, and HWID Spoofer at overwatch2hacks.net.',
   },
   '/products/overwatch-2-hacks/elite/': {
     title: 'Best Overwatch 2 Cheats | Elite OW2 Hacks',
@@ -41,7 +41,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/products/overwatch-2-hacks/utilities/': {
     title: 'HWID Utility | Overwatch2Hacks',
     description:
-      'HWID tool for PC when Battle.net login fails after hardware changes—listed beside Lite, Pro, and Elite overwatch 2 hacks.',
+      'HWID Spoofer for PC when Battle.net login fails after hardware changes—listed beside ESP, aimbot, and wallhack products.',
   },
   '/blog/': {
     title: 'Overwatch 2 Hacks Guides | OW2 Cheats Blog',

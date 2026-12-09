@@ -1,7 +1,7 @@
 ---
 import '../../../styles/product-cheat-page.css';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { productHub, productPages } from '../../../data/products';
+import { catalogProductPages, productHub } from '../../../data/products';
 import { resolvePageSeo } from '../../../config/seo';
 import { breadcrumbSchema, itemListSchema, webPageSchema } from '../../../utils/schema';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
@@ -17,7 +17,7 @@ import {
   TableRow,
 } from '@/components/starwind/table';
 
-const utilities = productPages.filter((p) => p.kind === 'utility');
+const utilities = catalogProductPages.filter((p) => p.kind === 'utility');
 const seo = resolvePageSeo('/products/overwatch-2-hacks/utilities/');
 const breadcrumbs = [
   { name: 'Home', path: '/' },

@@ -43,7 +43,7 @@ function cardLabel(product: (typeof catalogProductPages)[number]) {
     breadcrumbSchema(breadcrumbs),
     itemListSchema(
       catalogProductPages.map((product) => ({
-        name: product.title,
+        name: product.name,
         url: productPath(product.slug),
       })),
     ),
@@ -62,7 +62,7 @@ function cardLabel(product: (typeof catalogProductPages)[number]) {
         {catalogProductPages.map((product) => (
           <CatalogCard
             label={cardLabel(product)}
-            title={product.title}
+            title={product.name}
             href={productPath(product.slug)}
             buyUrl={product.buyUrl}
             features={product.features}

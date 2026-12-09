@@ -17,7 +17,7 @@ const s = t.cheats;
       {cheatPages.map((cheat, i) => (
         <CatalogCard
           label={cheat.tier ?? cheat.name}
-          title={cheat.title}
+          title={cheat.name}
           href={cheatPath(cheat.slug)}
           buyUrl={cheat.buyUrl}
           features={cheat.features}

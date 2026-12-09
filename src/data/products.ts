@@ -98,8 +98,8 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   },
   {
     num: '02',
-    title: 'Choose your access tier',
-    desc: 'Pick Lite, Pro, or Elite. Read the feature list on each page before you pay.',
+    title: 'Choose your product',
+    desc: 'Pick ESP, Aimbot, or Wallhack. Read the feature list on each page before you pay.',
   },
   {
     num: '03',
@@ -159,7 +159,7 @@ const galleryRaw = {
     src: productGalleryImages.skinPreview,
     alt: 'Overwatch 2 skin preview on hero loadout screen',
     caption: 'Skin preview',
-    captionDesc: 'Local cosmetic preview via Skin Changer—client-side only.',
+    captionDesc: 'Hero loadout preview on your PC—client-side only.',
   },
   gpAutoKill: {
     src: productGalleryImages.autoKill,
@@ -202,34 +202,34 @@ const tierAbout: Record<string, ProductPage['about']> = {
   lite: [
     {
       type: 'p',
-      text: 'Lite is for players who only want to see enemies on screen. You get boxes, health, and ult info without aimbot.',
+      text: 'ESP is for players who only want to see enemies on screen. You get boxes, health, and ult info without aimbot.',
     },
     { type: 'h2', text: 'ESP only' },
     {
       type: 'p',
-      text: 'No aimbot on Lite. You still aim yourself. Turn on stream mode if you record—ESP stays on your screen but not always on the recording.',
+      text: 'No aimbot on this product. You still aim yourself. Turn on stream mode if you record—ESP stays on your screen but not always on the recording.',
     },
   ],
   pro: [
     {
       type: 'p',
-      text: 'Pro is Lite plus aimbot and trigger help. Most ranked players pick Pro when they want aim assist and ESP together.',
+      text: 'Aimbot includes every ESP module plus aim and trigger help. Most ranked players pick it when they want vision and aim assist together.',
     },
     { type: 'h2', text: 'Aimbot + ESP' },
     {
       type: 'p',
-      text: 'Start with small FOV and higher smoothness from the default Pro preset. Use visible check so aimbot never locks through walls. Tweak per hero in Practice Range before ranked.',
+      text: 'Start with small FOV and higher smoothness from the default preset. Use visible check so aimbot never locks through walls. Tweak per hero in Practice Range before ranked.',
     },
   ],
   elite: [
     {
       type: 'p',
-      text: 'Elite is the full package: every Lite and Pro module, extra misc tools, and faster updates. Slots are limited so the team can push fixes quickly after each game patch.',
+      text: 'Wallhack is the full package: ESP, aimbot, the complete wallhack suite, extra misc tools, and faster updates. Slots are limited so the team can push fixes quickly after each game patch.',
     },
-    { type: 'h2', text: 'Full OW2 hacks workflow' },
+    { type: 'h2', text: 'Full wallhack workflow' },
     {
       type: 'p',
-      text: 'Elite power deserves disciplined profiles. Test in the Practice Range, start with portal conservative presets, and scale up over several sessions—not one slider sweep. Discord staff help Elite users tune before competitive queues.',
+      text: 'Full-suite access deserves disciplined profiles. Test in the Practice Range, start with portal conservative presets, and scale up over several sessions—not one slider sweep. Discord staff help Wallhack customers tune before competitive queues.',
     },
   ],
 };
@@ -244,7 +244,7 @@ const tierBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'Upgrade path' },
     {
       type: 'p',
-      text: 'Lite license holders can upgrade to Pro or Elite through the portal without losing config backups. Compare tiers on the main product hub or read the Lite vs Pro guide in the blog.',
+      text: 'ESP license holders can upgrade to Aimbot or Wallhack through the portal without losing config backups. Compare products on the main hub or read the comparison guides in the blog.',
     },
   ],
   pro: [
@@ -256,14 +256,14 @@ const tierBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'Recommended pairing' },
     {
       type: 'p',
-      text: 'Pro is the most popular tier at overwatch2hacks.net—enough firepower for ranked and Quick Play without Elite slot limits. Pair with our aimbot competitive guide before your first session.',
+      text: 'Aimbot is the most popular product at overwatch2hacks.net—enough for ranked and Quick Play without Wallhack slot limits. Pair with our aimbot competitive guide before your first session.',
     },
   ],
   elite: [
     { type: 'h2', text: 'Full suite and misc' },
     {
       type: 'p',
-      text: 'All Lite and Pro modules, extra misc tools, and the full wallhack set. Test in Practice Range before ranked—Elite has more toggles than Lite or Pro.',
+      text: 'ESP, aimbot, extra misc tools, and the full wallhack set. Test in Practice Range before ranked—this product has more toggles than ESP or Aimbot alone.',
     },
     { type: 'h2', text: 'Availability' },
     {
@@ -405,8 +405,7 @@ function buildTierPages(): ProductPage[] {
   return t.cheats.items.map((cheat) => {
     const slug = slugFromHref(cheat.href);
     const content = productContent[slug];
-    const displayName =
-      cheat.name === 'Lite' ? 'Overwatch 2 Lite' : cheat.name === 'Pro' ? 'Overwatch 2 Pro' : 'Overwatch 2 Elite';
+    const displayName = cheat.title;
     return {
       slug,
       kind: 'tier',
@@ -504,6 +503,6 @@ export const productHub = {
   title: t.products.title,
   subtitle: t.products.subtitle,
   description:
-    'Lite, Pro, and Elite overwatch 2 hacks for Battle.net PC, plus HWID tool when you need it.',
+    'ESP, aimbot, and wallhack overwatch 2 hacks for Battle.net PC, plus HWID Spoofer when you need it.',
   buyUrl: checkoutPath('ow2'),
 };

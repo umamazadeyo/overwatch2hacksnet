@@ -20,16 +20,6 @@ export const PRODUCT_SEO: Record<string, { title: string; description: string }>
     description:
       'Hardware ID utility for PC gamers switching rigs—pairs with overwatch 2 cheat software checkout and portal setup at overwatch2hacks.net.',
   },
-  ugc: {
-    title: 'UGC Account Tools | Overwatch2Hacks',
-    description:
-      'Appeal and account workflow utilities for PC players—listed alongside overwatch 2 hacks and OW2 cheat software on overwatch2hacks.net.',
-  },
-  'unlock-all': {
-    title: 'Overwatch 2 Skin Changer | Cosmetic Preview',
-    description:
-      'Local cosmetic preview utility for Overwatch 2—browse alongside overwatch 2 cheats and OW2 hacks product tiers on overwatch2hacks.net.',
-  },
 };
 
 export function getProductSeo(

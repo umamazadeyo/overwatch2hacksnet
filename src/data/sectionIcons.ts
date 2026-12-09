@@ -72,6 +72,10 @@ export const heroStatIcons: IconName[] = [
 ];
 
 export const cheatTierIcons: Record<string, IconName> = {
+  ESP: 'tierLite',
+  Aimbot: 'tierPro',
+  Wallhack: 'tierElite',
+  // Legacy keys if old copy is cached
   Lite: 'tierLite',
   Pro: 'tierPro',
   Elite: 'tierElite',

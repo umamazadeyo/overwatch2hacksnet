@@ -18,9 +18,10 @@ function link(text: string, href: string): string {
 }
 
 const productsHub = link('Products section', ROUTES.products);
-const lite = link('Overwatch 2 Lite', productPath('lite'));
-const pro = link('Overwatch 2 Pro', productPath('pro'));
-const elite = link('Overwatch 2 Elite', productPath('elite'));
+const esp = link('ESP', productPath('lite'));
+const aimbot = link('Aimbot', productPath('pro'));
+const wallhack = link('Wallhack', productPath('elite'));
+const hwid = link('HWID Spoofer', productPath('hwid-spoofer'));
 const utilities = link('utilities hub', ROUTES.productsUtilities);
 
 /** Core overwatch 2 hacks FAQ — published on /faq/ and reused site-wide. */
@@ -31,7 +32,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqProductsPage',
     q: 'What are the available Overwatch 2 hacks?',
     a: 'Overwatch 2 hacks are available in different configurations, with features designed around different gameplay preferences. Explore the available products on our website to compare their features and select the option that matches your requirements.',
-    aHtml: `Overwatch 2 hacks are available in different configurations, with features designed around different gameplay preferences. Explore ${productsHub} to compare ${lite}, ${pro}, and ${elite}, plus the ${utilities}, and select the option that matches your requirements.`,
+    aHtml: `Overwatch 2 hacks are available in different configurations, with features designed around different gameplay preferences. Explore ${productsHub} to compare ${esp}, ${aimbot}, and ${wallhack}, plus ${hwid} on the ${utilities}, and select the option that matches your requirements.`,
   },
   {
     id: 'ow2-hacks-pc',
@@ -39,7 +40,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqPlatforms',
     q: 'Where can I find Overwatch 2 hacks for PC?',
     a: 'You can explore the available Overwatch 2 products directly through our website. Visit the product section to review the available options and their respective features.',
-    aHtml: `You can explore overwatch 2 hacks for PC directly on overwatch2hacks.net. Visit the ${productsHub} to review ${lite}, ${pro}, ${elite}, and utility listings with their respective features.`,
+    aHtml: `You can explore overwatch 2 hacks for PC directly on overwatch2hacks.net. Visit the ${productsHub} to review ${esp}, ${aimbot}, ${wallhack}, and ${hwid} with their respective features.`,
   },
   {
     id: 'ow2-cheats-features-choose',
@@ -47,7 +48,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqComparePlans',
     q: 'What features should I look for when choosing Overwatch 2 cheats?',
     a: 'Consider the features included in each product, their configuration options, compatibility, and how they align with your individual preferences. Reviewing the available product descriptions makes it easier to compare your options.',
-    aHtml: `Consider the features listed on each tier page—ESP and wallhack on ${lite}, aimbot and trigger assist on ${pro}, and the full suite on ${elite}. Review configuration options, Windows compatibility, and how modules align with your preferences. Product descriptions on ${productsHub} are the comparison source before checkout.`,
+    aHtml: `Consider the features listed on each product page—player ESP on ${esp}, aimbot and trigger assist on ${aimbot}, and the full wallhack suite on ${wallhack}. Review configuration options, Windows compatibility, and how modules align with your preferences. Product descriptions on ${productsHub} are the comparison source before checkout.`,
   },
   {
     id: 'ow2-aimbot-esp-features',
@@ -55,7 +56,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqWhatIsEsp',
     q: 'Are Overwatch 2 aimbot and ESP available as product features?',
     a: 'Explore our product listings to see the available targeting and player-information features. Each product page provides details about its listed capabilities.',
-    aHtml: `Explore ${productsHub}: ${lite} lists hero ESP, wallhack overlay, and ultimate tracking; ${pro} and ${elite} add aimbot, trigger assist, smoothing, and per-hero profiles on top of Lite ESP. Each product page documents listed capabilities before you checkout.`,
+    aHtml: `Explore ${productsHub}: ${esp} lists hero ESP, overlays, and ultimate tracking; ${aimbot} adds aimbot, trigger assist, smoothing, and per-hero profiles on top of ESP; ${wallhack} includes the full suite. Each product page documents listed capabilities before you checkout.`,
   },
   {
     id: 'ow2-hacks-which-choose',
@@ -63,7 +64,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqRankTiers',
     q: 'Which Overwatch 2 hacks should I choose?',
     a: 'The right choice depends on the features and configuration options you are looking for. Compare the available products and review their individual descriptions before making your selection.',
-    aHtml: `The right overwatch 2 hacks tier depends on the features you want—ESP-only on ${lite}, aimbot plus ESP on ${pro}, or the complete OW2 suite on ${elite}. Compare descriptions on ${productsHub} and the Compare articles on our blog before making your selection.`,
+    aHtml: `The right product depends on the features you want—ESP-only on ${esp}, aimbot plus ESP on ${aimbot}, or the full wallhack suite on ${wallhack}. Compare descriptions on ${productsHub} and the Compare articles on our blog before making your selection.`,
   },
   {
     id: 'ow2-windows-compatible',
@@ -71,7 +72,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqPlatforms',
     q: 'Are the Overwatch 2 products compatible with Windows PC?',
     a: 'Review the compatibility information listed on each individual product page to identify the supported operating systems and requirements.',
-    aHtml: `Each cheat tier and utility page lists system requirements—Overwatch 2 via Battle.net on supported 64-bit Windows 10 and Windows 11 builds. Open ${lite}, ${pro}, or ${elite} (or a utility page) and read the compatibility block before checkout.`,
+    aHtml: `Each product page lists system requirements—Overwatch 2 via Battle.net on supported 64-bit Windows 10 and Windows 11 builds. Open ${esp}, ${aimbot}, ${wallhack}, or ${hwid} and read the compatibility block before checkout.`,
     scopes: ['lite', 'pro', 'elite', 'hwid-spoofer'],
   },
   {
@@ -80,7 +81,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqWhichTierEsp',
     q: 'How do I choose between different OW2 cheat products?',
     a: 'Start by comparing the features, configuration options, and specifications of the available products. Select the product that most closely matches your requirements.',
-    aHtml: `Start on ${productsHub}: ESP and wallhack on ${lite}, aimbot on ${pro}, everything on ${elite}. Need a hardware reset? Use ${utilities} for the HWID tool only.`,
+    aHtml: `Start on ${productsHub}: ${esp} for vision only, ${aimbot} for aim assist, ${wallhack} for the full suite. Need a hardware reset? Use ${hwid} or the ${utilities} page.`,
   },
   {
     id: 'ow2-full-collection',
@@ -88,7 +89,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqMore',
     q: 'Where can I explore the complete Overwatch 2 product collection?',
     a: 'Visit the Products section of our website to browse the available Overwatch 2 products and access their individual descriptions.',
-    aHtml: `Visit the ${productsHub} on overwatch2hacks.net to browse Lite, Pro, Elite overwatch 2 hacks and open the ${utilities} for companion tools. Each listing links to feature lists and secure checkout paths.`,
+    aHtml: `Visit the ${productsHub} on overwatch2hacks.net to browse ESP, Aimbot, Wallhack, and ${hwid}. Each listing links to feature lists and secure checkout paths.`,
   },
 ];
 

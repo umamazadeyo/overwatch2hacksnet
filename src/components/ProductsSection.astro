@@ -52,7 +52,7 @@ function cardLabel(product: (typeof catalogProductPages)[number]) {
                     <CatalogCard
                       class="catalog-card--carousel"
                       label={cardLabel(product)}
-                      title={product.title}
+                      title={product.name}
                       href={productPath(product.slug)}
                       buyUrl={product.buyUrl}
                       features={product.features}
