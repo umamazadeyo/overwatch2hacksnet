@@ -22,7 +22,9 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
     path.includes('/rss.xml') ||
     path.includes('dota') ||
     path.includes('vac-') ||
-    path.includes('valve-')
+    path.includes('valve-') ||
+    path.includes('/ugc/') ||
+    path.includes('/unlock-all/')
   ) {
     return undefined;
   }

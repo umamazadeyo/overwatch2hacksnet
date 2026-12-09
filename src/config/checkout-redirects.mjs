@@ -1,21 +1,15 @@
-/** Checkout destinations keyed by internal product id. */
+/** Checkout destinations keyed by internal product id (catalog products only). */
 export const CHECKOUT_URLS = {
   ow2: 'https://zadeyo.com/go/UMAMA?to=%2Fproducts%2Foverwatch-2&sf=zadeyo',
-  skinChanger: 'https://zadeyo.com/products/skin-changer',
   hwidSpoofer: 'https://zadeyo.com/go/UMAMA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo',
-  ugc: 'https://zadeyo.com/products/ugc',
 };
 
-/** Checkout paths → external product URLs (used by Node serve + Astro middleware). */
+/** Checkout paths → external product URLs (used by Node serve + Worker). */
 export const CHECKOUT_PATH_REDIRECTS = new Map([
   ['/go/overwatch-2', CHECKOUT_URLS.ow2],
   ['/go/overwatch-2/', CHECKOUT_URLS.ow2],
-  ['/go/skin-changer', CHECKOUT_URLS.skinChanger],
-  ['/go/skin-changer/', CHECKOUT_URLS.skinChanger],
   ['/go/hwid-spoofer', CHECKOUT_URLS.hwidSpoofer],
   ['/go/hwid-spoofer/', CHECKOUT_URLS.hwidSpoofer],
-  ['/go/ugc', CHECKOUT_URLS.ugc],
-  ['/go/ugc/', CHECKOUT_URLS.ugc],
 ]);
 
 export function resolveCheckoutPathRedirect(pathname) {

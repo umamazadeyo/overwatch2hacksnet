@@ -18,6 +18,8 @@ export default defineConfig({
     '/contact/': '/support/',
     '/products/overwatch-2-hacks/ugc/': '/products/overwatch-2-hacks/',
     '/products/overwatch-2-hacks/unlock-all/': '/products/overwatch-2-hacks/',
+    '/go/ugc/': '/products/overwatch-2-hacks/',
+    '/go/skin-changer/': '/products/overwatch-2-hacks/',
     '/blog/overwatch-2-skin-changer-guide/': '/blog/overwatch-2-elite-tier-guide/',
   },
   compressHTML: true,

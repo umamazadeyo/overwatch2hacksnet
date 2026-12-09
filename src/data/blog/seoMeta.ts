@@ -61,10 +61,10 @@ export const BLOG_SEO: Record<string, { title: string; description: string; head
       'Comfort settings for overwatch 2 wallhack and ESP—distance caps, contrast, and team-color filters.',
   },
   'overwatch-2-skin-changer-guide': {
-    heading: 'Overwatch 2 skin changer and cosmetic preview',
-    title: 'Overwatch 2 Skin Changer Guide',
+    heading: 'Overwatch 2 Elite tier and full suite features',
+    title: 'Overwatch 2 Elite Tier Guide',
     description:
-      'Local skin preview with Overwatch 2 skin changer utility—standalone or included on Elite at overwatch2hacks.net.',
+      'Explore the Wallhack full suite for Overwatch 2 on PC—ESP, aimbot, and expanded modules at overwatch2hacks.net.',
   },
   'overwatch-2-patch-day-checklist': {
     heading: 'Overwatch 2 patch day checklist for OW2 hacks',

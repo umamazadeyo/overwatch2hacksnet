@@ -87,8 +87,15 @@ export const productRelatedBlogSlugs: Record<string, string[]> = {
 
 const productBase = '/products/overwatch-2-hacks/';
 
-/** Delisted products — no catalog cards or product detail routes. */
+/** Delisted utilities — never catalog cards, routes, checkout, or sitemap entries. */
 export const RETIRED_PRODUCT_SLUGS = new Set(['ugc', 'unlock-all']);
+
+/** Only these slugs may appear in product grids, carousels, and /go/ static paths. */
+export const CATALOG_PRODUCT_SLUGS = ['lite', 'pro', 'elite', 'hwid-spoofer'] as const;
+
+export function isRetiredProductSlug(slug: string): boolean {
+  return RETIRED_PRODUCT_SLUGS.has(slug);
+}
 
 const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
@@ -466,14 +473,19 @@ function buildUtilityPages(): ProductPage[] {
     .filter((page): page is ProductPage => page !== null);
 }
 
-export const productPages: ProductPage[] = [...buildTierPages(), ...buildUtilityPages()];
+const catalogSlugSet = new Set<string>(CATALOG_PRODUCT_SLUGS);
 
-/** Cards on homepage and product hub — tiers plus listed utilities only. */
-export const catalogProductPages = productPages.filter((p) => !RETIRED_PRODUCT_SLUGS.has(p.slug));
+export const productPages: ProductPage[] = [...buildTierPages(), ...buildUtilityPages()].filter((p) =>
+  catalogSlugSet.has(p.slug),
+);
+
+/** Cards on homepage, hub, utilities table, and JSON-LD item lists. */
+export const catalogProductPages = productPages;
 
 export const cheatPages = productPages.filter((p) => p.kind === 'tier');
 
 export function getProductPage(slug: string) {
+  if (isRetiredProductSlug(slug)) return undefined;
   return productPages.find((p) => p.slug === slug);
 }
 

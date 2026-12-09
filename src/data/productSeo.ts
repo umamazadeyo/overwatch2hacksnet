@@ -1,24 +1,24 @@
 /** Per-product title tags and meta descriptions (unique focus, commercial intent). */
 export const PRODUCT_SEO: Record<string, { title: string; description: string }> = {
   lite: {
-    title: 'Overwatch 2 ESP & Wallhack | Lite OW2 Cheats',
+    title: 'ESP for Overwatch 2 PC | Player ESP & Overlays',
     description:
-      'Buy Overwatch 2 hacks for PC with hero ESP, wallhack overlays, and ult tracking—Lite tier overwatch 2 cheat software from overwatch2hacks.net.',
+      'Buy ESP for Overwatch 2 on PC—hero ESP, wallhack overlay, and ultimate tracking from overwatch2hacks.net.',
   },
   pro: {
-    title: 'Overwatch 2 Aimbot Download | Pro OW2 Cheats',
+    title: 'Aimbot for Overwatch 2 PC | ESP & Aim Assist',
     description:
-      'Overwatch 2 aimbot and ESP in one Pro package—OW2 cheats with smooth aim assist, trigger tools, and wallhack for PC competitive play.',
+      'Aimbot and ESP for Overwatch 2 on PC—smooth aim assist, trigger tools, and vision modules at overwatch2hacks.net.',
   },
   elite: {
-    title: 'Best Overwatch 2 Cheats | Elite OW2 Hacks',
+    title: 'Wallhack for Overwatch 2 PC | Full OW2 Suite',
     description:
-      'Best overwatch 2 hacks bundle: full aimbot suite, ESP, misc modules, and priority updates—buy overwatch 2 cheats Elite tier for PC.',
+      'Full wallhack suite for Overwatch 2 on PC—ESP, aimbot, misc modules, and priority updates at overwatch2hacks.net.',
   },
   'hwid-spoofer': {
     title: 'HWID Spoofer for PC | Overwatch2Hacks Utility',
     description:
-      'Hardware ID utility for PC gamers switching rigs—pairs with overwatch 2 cheat software checkout and portal setup at overwatch2hacks.net.',
+      'HWID Spoofer for PC when Battle.net login fails after hardware changes—pairs with OW2 cheat checkout at overwatch2hacks.net.',
   },
 };
 
