@@ -8,3 +8,5 @@ directory = "./dist"
 binding = "ASSETS"
 html_handling = "force-trailing-slash"
 not_found_handling = "404-page"
+# Required so fetch() can stamp X-Robots-Tag: noindex on *.workers.dev (asset-only route skips the Worker).
+run_worker_first = true
