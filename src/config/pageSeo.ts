@@ -39,9 +39,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
       'PC hardware utility for players using overwatch 2 hacks—portal setup and checkout at overwatch2hacks.net.',
   },
   '/products/overwatch-2-hacks/utilities/': {
-    title: 'OW2 Utilities | HWID, UGC & Skin Tools',
+    title: 'HWID Utility | Overwatch2Hacks',
     description:
-      'Utilities that pair with overwatch 2 hacks—HWID, UGC, and skin preview next to OW2 cheats tiers.',
+      'HWID tool for PC when Battle.net login fails after hardware changes—listed beside Lite, Pro, and Elite overwatch 2 hacks.',
   },
   '/blog/': {
     title: 'Overwatch 2 Hacks Guides | OW2 Cheats Blog',

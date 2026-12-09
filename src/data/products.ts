@@ -87,6 +87,9 @@ export const productRelatedBlogSlugs: Record<string, string[]> = {
 
 const productBase = '/products/overwatch-2-hacks/';
 
+/** Delisted products — no catalog cards or product detail routes. */
+export const RETIRED_PRODUCT_SLUGS = new Set(['ugc', 'unlock-all']);
+
 const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: '01',
@@ -436,6 +439,7 @@ function buildUtilityPages(): ProductPage[] {
     .filter((p) => p.href !== productBase)
     .map((product) => {
       const slug = slugFromHref(product.href);
+      if (RETIRED_PRODUCT_SLUGS.has(slug)) return null;
       const content = productContent[slug];
       return {
         slug,
@@ -459,10 +463,14 @@ function buildUtilityPages(): ProductPage[] {
         body: utilityBodies[slug] ?? [],
         relatedBlogSlugs: productRelatedBlogSlugs[slug] ?? [],
       };
-    });
+    })
+    .filter((page): page is ProductPage => page !== null);
 }
 
 export const productPages: ProductPage[] = [...buildTierPages(), ...buildUtilityPages()];
+
+/** Cards on homepage and product hub — tiers plus listed utilities only. */
+export const catalogProductPages = productPages.filter((p) => !RETIRED_PRODUCT_SLUGS.has(p.slug));
 
 export const cheatPages = productPages.filter((p) => p.kind === 'tier');
 
@@ -475,7 +483,7 @@ export function getCheatPage(slug: string) {
 }
 
 export function getAllProductSlugs() {
-  return productPages.map((p) => p.slug);
+  return catalogProductPages.map((p) => p.slug);
 }
 
 export function getAllCheatSlugs() {
@@ -483,13 +491,12 @@ export function getAllCheatSlugs() {
 }
 
 export const heroSlides = slide(
+  'gpHeroEsp',
   'gpMapHack',
   'gpScripts',
   'gpZoomHack',
-  'gpSkinChanger',
   'gpAutoKill',
   'gpFarmBot',
-  'gpHeroEsp',
 );
 
 export const productHub = {

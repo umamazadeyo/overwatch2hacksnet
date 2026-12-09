@@ -2,7 +2,7 @@
 import '../../../styles/product-cheat-page.css';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { t } from '../../../i18n';
-import { productHub, productPages } from '../../../data/products';
+import { catalogProductPages, productHub } from '../../../data/products';
 import { cheatTierIcons, productCategoryIcons } from '../../../data/sectionIcons';
 import { resolvePageSeo } from '../../../config/seo';
 import { breadcrumbSchema, collectionPageSchema, itemListSchema } from '../../../utils/schema';
@@ -16,14 +16,14 @@ const breadcrumbs = [
   { name: 'Products', path: productHub.path },
 ];
 
-function cardIcon(product: (typeof productPages)[number]) {
+function cardIcon(product: (typeof catalogProductPages)[number]) {
   if (product.kind === 'tier') {
     return cheatTierIcons[product.name] ?? 'crosshair';
   }
   return productCategoryIcons[product.category ?? ''] ?? 'package';
 }
 
-function cardLabel(product: (typeof productPages)[number]) {
+function cardLabel(product: (typeof catalogProductPages)[number]) {
   if (product.kind === 'tier') {
     return product.tier ?? product.name;
   }
@@ -42,7 +42,7 @@ function cardLabel(product: (typeof productPages)[number]) {
     }),
     breadcrumbSchema(breadcrumbs),
     itemListSchema(
-      productPages.map((product) => ({
+      catalogProductPages.map((product) => ({
         name: product.title,
         url: productPath(product.slug),
       })),
@@ -59,7 +59,7 @@ function cardLabel(product: (typeof productPages)[number]) {
       </div>
 
       <div class="mx-auto mt-10 grid max-w-4xl gap-6 sm:grid-cols-2">
-        {productPages.map((product) => (
+        {catalogProductPages.map((product) => (
           <CatalogCard
             label={cardLabel(product)}
             title={product.title}
