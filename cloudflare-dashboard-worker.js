@@ -1,5 +1,6 @@
 // Cloudflare → Workers → overwatch2hacksnet → Quick edit → REPLACE ALL → Deploy
-const CDN = 'https://cdn.jsdelivr.net/gh/umamazadeyo/overwatch2hacksnet@main/dist';
+// Bump commit SHA after each push that updates dist/ (jsDelivr @main can lag behind GitHub).
+const CDN = 'https://cdn.jsdelivr.net/gh/umamazadeyo/overwatch2hacksnet@202a97e/dist';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
