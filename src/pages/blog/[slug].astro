@@ -3,7 +3,7 @@ import '../../styles/blog-pages.css';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { t } from '../../i18n';
 import { getAllBlogSlugs, getBlogPost, getRelatedBlogPosts } from '../../data/blog';
-import { pageTitle } from '../../config/seo';
+import { getBlogSeo } from '../../data/blog/seoMeta';
 import {
   articleSchema,
   breadcrumbSchema,
@@ -50,10 +50,10 @@ function linkify(text: string): string {
       const normalized = normalizeInternalPath(href);
       return `<a href="${normalized}">${label}</a>`;
     })
-    .replace(/(https:\/\/dotacheats\.com[^\s.,;)]*)/g, (_match, url: string) => {
-      const path = url.replace(/^https:\/\/dotacheats\.com/, '');
+    .replace(/(https:\/\/overwatch2hacks\.net[^\s.,;)]*)/g, (_match, url: string) => {
+      const path = url.replace(/^https:\/\/overwatch2hacks\.net/, '');
       const normalized = normalizeInternalPath(path);
-      const href = normalized.startsWith('http') ? normalized : `https://dotacheats.com${normalized}`;
+      const href = normalized.startsWith('http') ? normalized : `https://overwatch2hacks.net${normalized}`;
       return `<a href="${href}">${url}</a>`;
     });
 }
@@ -65,14 +65,15 @@ function slugify(text: string): string {
     .replace(/^-|-$/g, '');
 }
 const published = parseBlogDate(post.date);
+const seo = getBlogSeo(post.slug, { title: post.title, desc: post.desc });
 ---
 
 <BaseLayout
-  title={pageTitle(post.title)}
-  description={post.desc}
+  title={seo.title}
+  description={seo.description}
   ogType="article"
   ogImage={post.image}
-  ogImageAlt={post.title}
+  ogImageAlt={seo.heading}
   articlePublishedTime={published}
   articleModifiedTime={published}
   jsonLd={[
@@ -179,8 +180,8 @@ const published = parseBlogDate(post.date);
           </Prose>
 
           <nav class="blog-article__actions" aria-label="Continue reading">
-            <Button as="a" href={checkoutPath('dota2')} variant="primary" aria-label={t.ui.checkoutAria}>
-              Buy Dota 2 Cheats
+            <Button as="a" href={checkoutPath('ow2')} variant="primary" aria-label={t.ui.checkoutAria}>
+              Buy Overwatch 2 Hacks
               <Icon name="arrowRight" size={17} />
             </Button>
             <Button as="a" href={ROUTES.products} variant="outline">

@@ -22,6 +22,18 @@ const MIME = {
   '.txt': 'text/plain; charset=utf-8',
 };
 
+function isWorkersDevHost(hostname) {
+  const host = (hostname || '').toLowerCase();
+  return host === 'workers.dev' || host.endsWith('.workers.dev');
+}
+
+function withWorkersDevNoindex(response, hostname) {
+  if (!isWorkersDevHost(hostname)) return response;
+  const headers = new Headers(response.headers);
+  headers.set('X-Robots-Tag', 'noindex');
+  return new Response(response.body, { status: response.status, headers });
+}
+
 function assetPath(p) {
   if (p === '/' || p === '') return '/index.html';
   if (p.endsWith('/')) return p + 'index.html';
@@ -36,23 +48,28 @@ function contentTypeForPath(path) {
   return MIME[ext] || 'application/octet-stream';
 }
 
-function proxiedResponse(res, servedPath) {
+function proxiedResponse(res, servedPath, hostname) {
   const headers = new Headers(res.headers);
   headers.set('content-type', contentTypeForPath(servedPath));
   headers.set('cache-control', 'public, max-age=120');
   headers.delete('content-disposition');
-  return new Response(res.body, { status: res.status, headers });
+  return withWorkersDevNoindex(
+    new Response(res.body, { status: res.status, headers }),
+    hostname,
+  );
 }
 
 export default {
   async fetch(request) {
-    const { pathname } = new URL(request.url);
+    const url = new URL(request.url);
+    const { pathname } = url;
+    const hostname = url.hostname;
     let served = assetPath(pathname);
     let res = await fetch(CDN + served, { cf: { cacheTtl: 300 } });
     if (res.status === 404 && !pathname.endsWith('/')) {
       served = pathname + '/index.html';
       res = await fetch(CDN + served, { cf: { cacheTtl: 300 } });
     }
-    return proxiedResponse(res, served);
+    return proxiedResponse(res, served, hostname);
   },
 };

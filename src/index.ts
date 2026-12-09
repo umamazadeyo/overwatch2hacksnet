@@ -2,6 +2,10 @@
  * Cloudflare Worker entry (default path for dashboard/Git integrations).
  * Serves uploaded static assets when present; otherwise proxies the GitHub Pages mirror.
  */
+import { resolveCheckoutPathRedirect } from './config/checkout-redirects.mjs';
+import { resolvePathRedirect } from '../scripts/redirects.mjs';
+import { withWorkersDevNoindex, workersDevRedirect } from './worker-preview';
+
 export interface Env {
   ASSETS?: Fetcher;
 }
@@ -79,14 +83,34 @@ async function fetchFromPages(
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
+    const { pathname, search, hash } = url;
+    const hostname = url.hostname;
+
+    const checkoutRedirect = resolveCheckoutPathRedirect(pathname);
+    if (checkoutRedirect) {
+      return workersDevRedirect(checkoutRedirect, 302, hostname);
+    }
+
+    const pathRedirect = resolvePathRedirect(pathname);
+    if (pathRedirect) {
+      return workersDevRedirect(`${pathRedirect}${search}${hash}`, 301, hostname);
+    }
+
+    let response: Response;
 
     if (env.ASSETS) {
       const assetResponse = await env.ASSETS.fetch(request);
-      if (assetResponse.status !== 404) return assetResponse;
+      if (assetResponse.status !== 404) {
+        response = assetResponse;
+      } else {
+        const cdn = await fetchFromPages(pathname, request, CDN_MIRROR);
+        response = cdn.status !== 404 ? cdn : await fetchFromPages(pathname, request, PAGES_MIRROR);
+      }
+    } else {
+      const cdn = await fetchFromPages(pathname, request, CDN_MIRROR);
+      response = cdn.status !== 404 ? cdn : await fetchFromPages(pathname, request, PAGES_MIRROR);
     }
 
-    const cdn = await fetchFromPages(url.pathname, request, CDN_MIRROR);
-    if (cdn.status !== 404) return cdn;
-    return fetchFromPages(url.pathname, request, PAGES_MIRROR);
+    return withWorkersDevNoindex(response, hostname);
   },
 };

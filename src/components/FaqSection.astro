@@ -22,13 +22,14 @@ interface Props {
   contentAlign?: 'left' | 'center';
   id?: string;
   class?: string;
+  titleHeadingLevel?: 'h1' | 'h2';
 }
 
 const {
   items,
   eyebrow = 'FAQ',
   title = 'Straight answers before checkout.',
-  subtitle = 'Compatibility, bans and access—no vague promises.',
+  subtitle = 'Compare overwatch 2 hacks tiers, products, and OW2 features for PC.',
   titleId = 'faq-heading',
   showFilters = false,
   filterTopics,
@@ -36,20 +37,18 @@ const {
   contentAlign = 'center',
   id: sectionId,
   class: className,
+  titleHeadingLevel = 'h1',
 } = Astro.props;
 
 const topicLabels: Record<FaqTopic, string> = {
   all: 'All',
   plans: 'Plans',
-  esp: 'Map hack / ESP',
-  scripts: 'Scripts',
-  safety: 'Safety',
+  esp: 'ESP & aimbot',
   products: 'Products',
-  blog: 'Blog',
   setup: 'Setup',
 };
 
-const filters = filterTopics ?? (['all', 'plans', 'esp', 'scripts', 'safety', 'products'] as FaqTopic[]);
+const filters = filterTopics ?? (['all', 'products', 'plans', 'esp', 'setup'] as FaqTopic[]);
 ---
 
 <section
@@ -66,6 +65,7 @@ const filters = filterTopics ?? (['all', 'plans', 'esp', 'scripts', 'safety', 'p
       desc={subtitle}
       titleId={titleId}
       centered={centered}
+      headingLevel={titleHeadingLevel}
     />
 
     {

@@ -17,6 +17,7 @@ const skipOptimize =
 
 const env = {
   ...process.env,
+  PUBLIC_SITE_ORIGIN: process.env.PUBLIC_SITE_ORIGIN ?? 'https://overwatch2hacks.net',
   NODE_OPTIONS: [process.env.NODE_OPTIONS, '--max-old-space-size=8192'].filter(Boolean).join(' ').trim(),
 };
 

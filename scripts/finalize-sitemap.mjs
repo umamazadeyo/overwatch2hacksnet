@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { PUBLIC_SITE_ORIGIN } from './site-origin.mjs';
 
 const root = process.cwd();
 const dist = path.join(root, 'dist');
@@ -11,11 +12,22 @@ if (!fs.existsSync(source)) {
 }
 
 const raw = fs.readFileSync(source, 'utf8');
-const urlCount = (raw.match(/<url>/g) ?? []).length;
+let urlCount = (raw.match(/<url>/g) ?? []).length;
 
 if (urlCount === 0) {
   console.error('finalize-sitemap: sitemap-0.xml contains no URLs.');
   process.exit(1);
+}
+
+/** Force every sitemap <loc> to the canonical production origin (never workers.dev). */
+function rewriteSitemapOrigins(xml, origin) {
+  return xml.replace(
+    /<loc>\s*https?:\/\/[^/]+(\/[^<]*)?\s*<\/loc>/g,
+    (_match, pathPart = '/') => {
+      const path = pathPart || '/';
+      return `<loc>${origin}${path}</loc>`;
+    },
+  );
 }
 
 function formatUrlset(xml) {
@@ -35,13 +47,16 @@ function formatUrlset(xml) {
     .replace(/<\/priority>/g, '</priority>\n');
 }
 
-const formatted = formatUrlset(raw);
+const rewritten = rewriteSitemapOrigins(raw, PUBLIC_SITE_ORIGIN);
+const formatted = formatUrlset(rewritten);
+urlCount = (formatted.match(/<url>/g) ?? []).length;
+
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), formatted, 'utf8');
 
 const indexXml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
-    <loc>https://dotacheats.com/sitemap.xml</loc>
+    <loc>${PUBLIC_SITE_ORIGIN}/sitemap.xml</loc>
     <lastmod>${new Date().toISOString().slice(0, 10)}</lastmod>
   </sitemap>
 </sitemapindex>
@@ -49,4 +64,17 @@ const indexXml = `<?xml version="1.0" encoding="UTF-8"?>
 fs.writeFileSync(path.join(dist, 'sitemap-index.xml'), indexXml, 'utf8');
 fs.writeFileSync(path.join(dist, 'sitemap-0.xml'), formatted, 'utf8');
 
-console.log(`Sitemap finalized: ${urlCount} URLs → dist/sitemap.xml`);
+// Keep public/robots.txt and dist/robots.txt aligned with production sitemap.
+const robots = `User-agent: *
+Allow: /
+
+Disallow: /go/
+
+Sitemap: ${PUBLIC_SITE_ORIGIN}/sitemap.xml
+
+# RSS: ${PUBLIC_SITE_ORIGIN}/rss.xml
+`;
+fs.writeFileSync(path.join(dist, 'robots.txt'), robots, 'utf8');
+fs.writeFileSync(path.join(root, 'public', 'robots.txt'), robots, 'utf8');
+
+console.log(`Sitemap finalized: ${urlCount} URLs → dist/sitemap.xml (${PUBLIC_SITE_ORIGIN})`);

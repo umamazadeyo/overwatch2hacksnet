@@ -209,6 +209,7 @@ export interface Translations {
       desc: string;
       linkLabel: string;
       href: string;
+      entireCardLink?: boolean;
     }[];
     ticketTitle: string;
     ticketItems: { title: string; desc: string }[];

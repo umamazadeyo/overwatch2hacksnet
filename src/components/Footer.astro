@@ -1,11 +1,12 @@
 ---
 import { t } from '../i18n';
+import { SITE_FAVICON } from '../data/siteImages';
 import { Separator } from '@/components/starwind/separator';
 
 const resourceLinks = [
   { href: '/blog/', label: 'Blog archive', ariaLabel: 'Blog' },
-  { href: '/products/dota-2-cheats/elite/', label: 'Elite cheats', ariaLabel: 'Elite cheats' },
-  { href: '/products/dota-2-cheats/', label: 'Products & utilities', ariaLabel: 'Products' },
+  { href: '/products/overwatch-2-hacks/elite/', label: 'Best overwatch 2 cheats', ariaLabel: 'Elite overwatch 2 hacks' },
+  { href: '/products/overwatch-2-hacks/', label: 'Buy overwatch 2 hacks', ariaLabel: 'Products' },
   { href: '/support/', label: t.footer.support },
 ];
 
@@ -21,8 +22,8 @@ const legalLinks = [
     <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
       <div class="space-y-4">
         <a href="/" class="inline-flex items-center gap-2.5 font-[family-name:var(--font-heading)] text-lg font-bold" aria-label={t.ui.homeAria}>
-          <img src="/logo.svg" alt="" width="32" height="32" class="rounded-md" />
-          <span aria-hidden="true">Dota<span class="text-primary">Cheats</span></span>
+          <img src={SITE_FAVICON} alt="" width="32" height="32" class="rounded-md" />
+          <span aria-hidden="true">Overwatch<span class="text-primary">2Hacks</span></span>
         </a>
         <p class="text-sm text-muted-foreground">{t.footer.tagline}</p>
       </div>

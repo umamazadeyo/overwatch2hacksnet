@@ -1,0 +1,35 @@
+---
+import { CHECKOUT_SLUG_TO_PRODUCT } from '../../config/checkout';
+import { CHECKOUT_URLS } from '../../config/checkout-redirects.mjs';
+import { canonicalUrl } from '../../config/seo';
+
+export function getStaticPaths() {
+  return Object.entries(CHECKOUT_SLUG_TO_PRODUCT).map(([slug]) => ({
+    params: { slug },
+  }));
+}
+
+const { slug } = Astro.params;
+const product = slug ? CHECKOUT_SLUG_TO_PRODUCT[slug] : undefined;
+const destination = product ? CHECKOUT_URLS[product] : null;
+
+if (!destination) {
+  return Astro.redirect('/');
+}
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0;url=${destination}`} />
+    <link rel="canonical" href={canonicalUrl(`/go/${slug}/`)} />
+    <title>Continue to checkout</title>
+  </head>
+  <body>
+    <p>
+      <a href={destination}>Continue to checkout</a>
+    </p>
+  </body>
+</html>

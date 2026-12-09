@@ -21,9 +21,9 @@ const faqs = getAllFaqs();
   description={seo.description}
   jsonLd={[
     webPageSchema({
-      name: 'FAQ — Dota 2 Cheats & Products',
+      name: 'FAQ — Buy Overwatch 2 Hacks & OW2 Cheats',
       description:
-        'Answers about Dota 2 cheat tiers, map hack, scripts, HWID tools, blog guides and checkout at dotacheats.com.',
+        'Answers about overwatch 2 hacks tiers, aimbot, ESP, wallhack, utilities, blog guides, and checkout at overwatch2hacks.net.',
       url: '/faq/',
     }),
     faqPageSchema(faqs.map((f, i) => ({ num: String(i + 1).padStart(2, '0'), q: f.q, a: f.a.replace(/<[^>]+>/g, '') }))),
@@ -36,8 +36,8 @@ const faqs = getAllFaqs();
       <div class="mt-6">
         <SectionHeader
           eyebrow="Help center"
-          title="FAQ for cheats, products & guides"
-          desc="Everything about Lite, Pro, Elite tiers, utilities, safety and blog topics—in one place."
+          title="Overwatch 2 hacks FAQ"
+          desc="Compare overwatch 2 cheats, ESP, aimbot tiers, and OW2 products for Battle.net PC—answers before you checkout."
           titleId="faq-page-title"
         />
       </div>

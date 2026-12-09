@@ -1,156 +1,276 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>DotaCheats Blog</title>
-    <link>https://dotacheats.com/blog/</link>
-    <description>Dota 2 cheat guides, patch notes, and setup walkthroughs from dotacheats.com.</description>
+    <title>Overwatch2Hacks Blog</title>
+    <link>https://overwatch2hacks.net/blog/</link>
+    <description>Overwatch 2 hacks guides—aimbot, ESP, wallhack setup, and buy workflows from overwatch2hacks.net.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:32:23 GMT</lastBuildDate>
-    <atom:link href="https://dotacheats.com/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 09 Dec 2026 00:12:59 GMT</lastBuildDate>
+    <atom:link href="https://overwatch2hacks.net/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>Dota 2 cheat codes guide: console commands for practice lobbies</title>
-      <link>https://dotacheats.com/blog/dota-2-cheat-codes-guide/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-cheat-codes-guide/</guid>
-      <description>Full list of Dota 2 cheat codes for custom lobbies—gold, levels, vision, hero spawn and item commands.</description>
+      <title>Best Overwatch 2 Hacks: Comparing Available Options</title>
+      <link>https://overwatch2hacks.net/blog/best-overwatch-2-hacks-comparing-options/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/best-overwatch-2-hacks-comparing-options/</guid>
+      <description>Compare the best overwatch 2 hacks tiers—Lite ESP, Pro aimbot, and Elite full suite for Battle.net PC at overwatch2hacks.net.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch1.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Where to Buy Overwatch 2 Hacks for PC</title>
+      <link>https://overwatch2hacks.net/blog/where-to-buy-overwatch-2-hacks-pc/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/where-to-buy-overwatch-2-hacks-pc/</guid>
+      <description>Where to buy overwatch 2 hacks for PC—secure checkout, operator portal delivery, and Lite, Pro, or Elite tiers on Battle.net.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch2.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 Cheats: Choosing the Right Features</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-cheats-choosing-features/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-cheats-choosing-features/</guid>
+      <description>Choose overwatch 2 cheats features across Lite, Pro, and Elite—ESP, wallhack, aimbot, and misc modules for PC.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch3.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 Aimbot: Comparing Available Options</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-aimbot-comparing-options/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-aimbot-comparing-options/</guid>
+      <description>Compare overwatch 2 aimbot options on Pro and Elite—smoothing, trigger assist, hero profiles, and presets for PC.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch4.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 ESP: Exploring Available Features</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-esp-exploring-features/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-esp-exploring-features/</guid>
+      <description>Explore overwatch 2 ESP features—hero boxes, health, distance, ult tracking, and stream-friendly overlay on Lite and up.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-1-visuals.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 Wallhack: Product Features and Options</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-wallhack-product-features/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-wallhack-product-features/</guid>
+      <description>Overwatch 2 wallhack product features on Lite, Pro, and Elite—overlay modes, filters, and full suite options on PC.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-2-aimbot.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Best Overwatch 2 Cheats for Competitive Players</title>
+      <link>https://overwatch2hacks.net/blog/best-overwatch-2-cheats-competitive/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/best-overwatch-2-cheats-competitive/</guid>
+      <description>Best overwatch 2 cheats for competitive PC play—Pro aimbot plus ESP and Elite full suite presets at overwatch2hacks.net.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-3-misc.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 Hacks for Windows PC: Product Comparison</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-hacks-windows-pc-comparison/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-hacks-windows-pc-comparison/</guid>
+      <description>Compare overwatch 2 hacks for Windows PC—Lite, Pro, Elite external loader tiers for Battle.net Overwatch 2.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/havana-night-payload-showdown.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 Aimbot and ESP: Choosing the Right Combination</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-aimbot-esp-combination/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-aimbot-esp-combination/</guid>
+      <description>Choose the right overwatch 2 aimbot and ESP combination on Pro and Elite—vision first, aim second, cloud presets included.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/crisp-gold-sight-sci-fi-courtyard-1.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 Cheat Software: Comparing Product Features</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-cheat-software-product-comparison/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-cheat-software-product-comparison/</guid>
+      <description>Compare overwatch 2 cheat software products—external loader tiers, utilities, and portal delivery on PC.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/icy-hangar-training-bay-hud.webp" type="image/png" />
+    </item>
+    <item>
+      <title>OW2 Hacks: Exploring Available Product Options</title>
+      <link>https://overwatch2hacks.net/blog/ow2-hacks-product-options/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/ow2-hacks-product-options/</guid>
+      <description>Explore OW2 hacks product options—Lite, Pro, Elite, and utilities for Battle.net PC at overwatch2hacks.net.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch1.webp" type="image/png" />
+    </item>
+    <item>
+      <title>OW2 Cheats for PC: Comparing Available Tools</title>
+      <link>https://overwatch2hacks.net/blog/ow2-cheats-pc-comparing-tools/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/ow2-cheats-pc-comparing-tools/</guid>
+      <description>Compare OW2 cheats for PC—ESP, wallhack, aimbot, and Elite tools on Windows Battle.net at overwatch2hacks.net.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch2.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 Hacks: A Complete Product Comparison</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-hacks-complete-product-comparison/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-hacks-complete-product-comparison/</guid>
+      <description>Complete overwatch 2 hacks product comparison—every Lite, Pro, and Elite module plus utilities for PC.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch3.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 Cheats: Finding the Right Product for Your Needs</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-cheats-find-right-product/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-cheats-find-right-product/</guid>
+      <description>Find the right overwatch 2 cheats product—match Lite, Pro, or Elite to your heroes, modes, and PC workflow.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch4.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 Hacks: Exploring Features and Product Options</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-hacks-features-product-options/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-hacks-features-product-options/</guid>
+      <description>Explore overwatch 2 hacks features and product options—ESP, aimbot, misc, utilities, and portal presets on PC.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-1-visuals.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 hacks getting started on PC</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-hacks-getting-started/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-hacks-getting-started/</guid>
+      <description>Start with overwatch 2 hacks on PC—portal access, loader basics, and tier overview at overwatch2hacks.net.</description>
       <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-cheat-codes-guide.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch1.webp" type="image/png" />
     </item>
     <item>
-      <title>All Dota 2 console cheats and tips</title>
-      <link>https://dotacheats.com/blog/dota-2-console-cheats-tips/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-console-cheats-tips/</guid>
-      <description>Private lobby cheat list with refresh, wtf mode, creep spawn and bot commands explained.</description>
+      <title>Overwatch 2 hack tuning tips</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-hack-tuning-tips/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-hack-tuning-tips/</guid>
+      <description>Practical overwatch 2 hacks tuning—smoothing, FOV, and ESP distance before you queue competitive on PC.</description>
       <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-console-cheats-tips.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch2.webp" type="image/png" />
     </item>
     <item>
-      <title>How to use cheat codes in Dota 2</title>
-      <link>https://dotacheats.com/blog/how-to-use-dota-2-cheat-codes/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/how-to-use-dota-2-cheat-codes/</guid>
-      <description>Enable cheats in lobbies, open the console and understand the difference between practice codes and private dota cheats.</description>
+      <title>How to use Overwatch 2 cheat software</title>
+      <link>https://overwatch2hacks.net/blog/how-to-use-overwatch-2-cheat-software/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/how-to-use-overwatch-2-cheat-software/</guid>
+      <description>Step-by-step overwatch 2 cheat software setup—operator portal, external loader, and presets for Battle.net PC.</description>
+      <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch3.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 cheats features guide</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-cheats-features-guide/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-cheats-features-guide/</guid>
+      <description>Full overwatch 2 cheats feature map across Lite, Pro, and Elite—ESP, wallhack, aimbot, and misc modules for PC.</description>
       <pubDate>Mon, 17 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/how-to-use-dota-2-cheat-codes.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-1-visuals.webp" type="image/png" />
     </item>
     <item>
-      <title>Dota 2 cheats features: scripts, bots, map hack and more</title>
-      <link>https://dotacheats.com/blog/dota-2-cheats-features-guide/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-cheats-features-guide/</guid>
-      <description>Complete guide to our dota 2 cheats—Auto Combo, Auto Farm Bot, Skin Changer, Zoom Hack, Map Hack and Auto Dagon.</description>
+      <title>Overwatch 2 hacks for PC: loader workflow</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-hacks-for-pc-loader/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-hacks-for-pc-loader/</guid>
+      <description>Overwatch 2 hacks for PC use an external loader and overlay suite—how modules attach to your Battle.net session.</description>
       <pubDate>Mon, 17 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-cheats-features-guide.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch4.webp" type="image/png" />
     </item>
     <item>
-      <title>Dota 2 console commands and cheats: chat vs console</title>
-      <link>https://dotacheats.com/blog/dota-2-console-commands-cheats/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-console-commands-cheats/</guid>
-      <description>Side-by-side chat cheats and console commands for gold, levels, vision and game start in private lobbies.</description>
+      <title>Overwatch 2 Lite vs Pro</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-lite-vs-pro/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-lite-vs-pro/</guid>
+      <description>Compare overwatch 2 hacks tiers—Lite ESP and wallhack vs Pro aimbot plus ESP for PC competitive play.</description>
       <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-console-commands-cheats.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-3-misc.webp" type="image/png" />
     </item>
     <item>
-      <title>Dota 2 Lite vs Pro: which tier fits you</title>
-      <link>https://dotacheats.com/blog/dota-2-lite-vs-pro/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-lite-vs-pro/</guid>
-      <description>Map awareness vs script automation—compare Lite and Pro dota cheats for ranked and Turbo.</description>
+      <title>Overwatch 2 Elite tier guide</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-elite-tier-guide/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-elite-tier-guide/</guid>
+      <description>Elite overwatch 2 hacks bundle aimbot, ESP, wallhack, misc tools, and skin preview—who Elite fits on PC.</description>
+      <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-2-aimbot.webp" type="image/png" />
+    </item>
+    <item>
+      <title>Overwatch 2 aimbot for competitive play</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-aimbot-competitive/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-aimbot-competitive/</guid>
+      <description>Tune overwatch 2 aimbot profiles for competitive PC queues—Pro tier presets and hero-aware smoothing.</description>
       <pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-lite-vs-pro.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-2-aimbot.webp" type="image/png" />
     </item>
     <item>
-      <title>Elite tier guide: when to upgrade your dota cheats</title>
-      <link>https://dotacheats.com/blog/dota-2-elite-tier-guide/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-elite-tier-guide/</guid>
-      <description>Auto Farm Bot, Auto Kill Steal, Skin Changer and full map hack—who Elite is for and how to tune safely.</description>
+      <title>Overwatch 2 ESP and wallhack setup</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-esp-wallhack-setup/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-esp-wallhack-setup/</guid>
+      <description>Configure overwatch 2 ESP and wallhack overlays—hero boxes, ult alerts, and readable colors on PC.</description>
       <pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-elite-tier-guide.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/havana-night-payload-showdown.webp" type="image/png" />
     </item>
     <item>
-      <title>Dota 2 scripts for ranked MMR</title>
-      <link>https://dotacheats.com/blog/dota-2-scripts-ranked-mmr/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-scripts-ranked-mmr/</guid>
-      <description>Auto Combo, Prediction and Activator configs for climbing ranked with Pro tier dota 2 cheats.</description>
+      <title>Overwatch 2 wallhack vision settings</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-wallhack-vision-settings/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-wallhack-vision-settings/</guid>
+      <description>Comfort settings for overwatch 2 wallhack and ESP—distance caps, contrast, and team-color filters.</description>
       <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-scripts-ranked-mmr.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/crisp-gold-sight-sci-fi-courtyard-1.webp" type="image/png" />
     </item>
     <item>
-      <title>Map hack setup for Dota 2 ranked</title>
-      <link>https://dotacheats.com/blog/dota-2-map-hack-setup/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-map-hack-setup/</guid>
-      <description>Enemy position tracking, ward ESP, smoke alerts and vision detector tuning for Lite and Elite tiers.</description>
+      <title>Overwatch 2 skin changer guide</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-skin-changer-guide/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-skin-changer-guide/</guid>
+      <description>Local skin preview with Overwatch 2 skin changer utility—standalone or included on Elite at overwatch2hacks.net.</description>
       <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-map-hack-setup.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch3.webp" type="image/png" />
     </item>
     <item>
-      <title>Zoom hack guide for Dota 2</title>
-      <link>https://dotacheats.com/blog/dota-2-zoom-hack-guide/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-zoom-hack-guide/</guid>
-      <description>Extended camera view, dynamic zoom and safe angle lock for supports and midlaners.</description>
+      <title>Overwatch 2 patch day checklist</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-patch-day-checklist/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-patch-day-checklist/</guid>
+      <description>After Overwatch 2 updates—check status, reload loader builds, and restore cloud presets on PC.</description>
       <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-zoom-hack-guide.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/icy-hangar-training-bay-hud.webp" type="image/png" />
     </item>
     <item>
-      <title>Skin changer and Unlock All for Dota 2</title>
-      <link>https://dotacheats.com/blog/dota-2-skin-changer-guide/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-skin-changer-guide/</guid>
-      <description>Preview arcanas, immortals and exclusive sets locally with our Unlock All Skin Changer module.</description>
+      <title>HWID utility for Overwatch 2 on PC</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-hwid-utility-pc/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-hwid-utility-pc/</guid>
+      <description>When to use the HWID utility with overwatch 2 hacks—hardware changes, portal workflow, and verification.</description>
       <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-skin-changer-guide.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/worldvfx-cheating-in-overwatch-but-i-just-cant-get-banned-1itw0vkptt0-1058x595-1.webp" type="image/png" />
     </item>
     <item>
-      <title>VAC patch day checklist for Dota 2 cheats</title>
-      <link>https://dotacheats.com/blog/vac-patch-day-checklist/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/vac-patch-day-checklist/</guid>
-      <description>Status banner, loader reload and conservative profiles after every Dota 2 or VAC update.</description>
+      <title>How to buy overwatch 2 hacks</title>
+      <link>https://overwatch2hacks.net/blog/how-to-buy-overwatch-2-hacks/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/how-to-buy-overwatch-2-hacks/</guid>
+      <description>Buy overwatch 2 hacks step by step—pick Lite, Pro, or Elite and unlock the operator portal on PC.</description>
       <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/vac-patch-day-checklist.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/overwatch2.webp" type="image/png" />
     </item>
     <item>
-      <title>HWID spoofer vs new account after a VAC ban</title>
-      <link>https://dotacheats.com/blog/dota-2-hwid-spoofer-after-ban/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-hwid-spoofer-after-ban/</guid>
-      <description>When to spoof hardware, when to start fresh, and how dotacheats.com/products/dota-2-cheats fits each path.</description>
+      <title>Overwatch 2 aimbot hero profiles</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-aimbot-hero-profiles/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-aimbot-hero-profiles/</guid>
+      <description>Hero-focused overwatch 2 aimbot presets—hitscan, projectile, tank, and support profiles on Pro and Elite.</description>
       <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-hwid-spoofer-after-ban.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-2-aimbot.webp" type="image/png" />
     </item>
     <item>
-      <title>How to buy Dota 2 cheats in 2026</title>
-      <link>https://dotacheats.com/blog/how-to-buy-dota-2-cheats-2026/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/how-to-buy-dota-2-cheats-2026/</guid>
-      <description>Step-by-step purchase walkthrough for Lite, Pro and Elite via our secure checkout.</description>
+      <title>Overwatch 2 loader troubleshooting</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-loader-troubleshooting/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-loader-troubleshooting/</guid>
+      <description>Fix loader, portal, and overlay issues for overwatch 2 cheat software on Windows 10 and 11 PC.</description>
       <pubDate>Tue, 11 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/how-to-buy-dota-2-cheats-2026.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/icy-hangar-training-bay-hud.webp" type="image/png" />
     </item>
     <item>
-      <title>Auto combo hero scripts: Invoker, PA and Lion</title>
-      <link>https://dotacheats.com/blog/dota-2-auto-combo-hero-scripts/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-auto-combo-hero-scripts/</guid>
-      <description>Hero-specific combo examples for Pro tier scripts—Invoker tornado combos, PA blink dagger and Lion finger chains.</description>
+      <title>Overwatch 2 external cheat software</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-external-cheat-software/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-external-cheat-software/</guid>
+      <description>Why overwatch 2 hacks run as external cheat software—overlay architecture and cloud config on PC.</description>
       <pubDate>Tue, 11 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-auto-combo-hero-scripts.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-3-misc.webp" type="image/png" />
     </item>
     <item>
-      <title>Valve Anti-Cheat was unable to verify Dota 2</title>
-      <link>https://dotacheats.com/blog/valve-anti-cheat-unable-to-verify/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/valve-anti-cheat-unable-to-verify/</guid>
-      <description>Fix verification errors, file integrity checks and when to use Account Recovery after VAC issues.</description>
+      <title>Overwatch 2 stream overlay setup</title>
+      <link>https://overwatch2hacks.net/blog/overwatch-2-stream-overlay-setup/</link>
+      <guid isPermaLink="true">https://overwatch2hacks.net/blog/overwatch-2-stream-overlay-setup/</guid>
+      <description>Stream-friendly overlay modes hide ESP from capture tools—OBS and Game Bar workflow for creators.</description>
       <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/valve-anti-cheat-unable-to-verify.png" type="image/png" />
-    </item>
-    <item>
-      <title>Dota 2 external cheat guide</title>
-      <link>https://dotacheats.com/blog/dota-2-external-cheat-guide/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-external-cheat-guide/</guid>
-      <description>Why external dota 2 cheats matter, how the external loader works on PC and what makes private software safer than free tools.</description>
-      <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-external-cheat-guide.png" type="image/png" />
-    </item>
-    <item>
-      <title>Stream-proof overlay setup for Dota 2</title>
-      <link>https://dotacheats.com/blog/dota-2-stream-proof-setup/</link>
-      <guid isPermaLink="true">https://dotacheats.com/blog/dota-2-stream-proof-setup/</guid>
-      <description>Hide map hack and script overlays from OBS, Game Bar and capture cards—test workflow for content creators.</description>
-      <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://dotacheats.com/images/blog/dota-2-stream-proof-setup.png" type="image/png" />
+      <enclosure url="https://overwatch2hacks.net/images/blog/zadeyo-overwatch2-1-visuals.webp" type="image/png" />
     </item>
   </channel>
 </rss>

@@ -1,7 +1,7 @@
 {
-  "name": "DotaCheats",
-  "short_name": "DotaCheats",
-  "description": "Dota 2 cheats with scripts, map hack, zoom hack and skin changer for PC.",
+  "name": "Overwatch2Hacks",
+  "short_name": "OW2 Hacks",
+  "description": "Overwatch 2 hacks with aimbot, ESP, and wallhack cheat software for PC.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -10,12 +10,12 @@
   "lang": "en-US",
   "icons": [
     {
-      "src": "/apple-touch-icon.png",
+      "src": "/images/blog/owfavicon.png",
       "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "/favicon-32.png",
+      "src": "/images/blog/owfavicon.png",
       "sizes": "32x32",
       "type": "image/png"
     }

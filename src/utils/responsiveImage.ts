@@ -14,11 +14,22 @@ export function stripRasterExt(src: string): string {
   return src.replace(RASTER_EXT, '');
 }
 
+/** Blog / single-file webp assets have no `-{width}.webp` siblings. */
+export function usesResponsiveVariants(src: string): boolean {
+  return /\.(png|jpe?g)$/i.test(src);
+}
+
 export function webpSrc(src: string, width: number): string {
+  if (!usesResponsiveVariants(src)) {
+    return src;
+  }
   return `${stripRasterExt(src)}-${width}.webp`;
 }
 
 export function responsiveSrcSet(src: string, widths: readonly number[] = DEFAULT_IMAGE_WIDTHS): string {
+  if (!usesResponsiveVariants(src)) {
+    return `${src} 1x`;
+  }
   return widths.map((width) => `${webpSrc(src, width)} ${width}w`).join(', ');
 }
 

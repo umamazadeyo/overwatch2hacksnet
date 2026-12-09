@@ -6,15 +6,15 @@ import { sitemapSerialize } from './src/config/sitemap.ts';
 const githubPages = process.env.GITHUB_PAGES === '1' || process.env.GITHUB_PAGES === 'true';
 
 export default defineConfig({
-  site: githubPages ? 'https://umamazadeyo.github.io' : 'https://dotacheats.com',
+  site: githubPages ? 'https://umamazadeyo.github.io' : 'https://overwatch2hacks.net',
   base: githubPages ? '/overwatch2hacksnet' : undefined,
   trailingSlash: 'always',
   redirects: {
-    '/cheats/': '/products/dota-2-cheats/',
-    '/cheats/lite/': '/products/dota-2-cheats/',
-    '/cheats/pro/': '/products/dota-2-cheats/',
-    '/cheats/elite/': '/products/dota-2-cheats/elite/',
-    '/cheats/compare/': '/blog/dota-2-lite-vs-pro/',
+    '/cheats/': '/products/overwatch-2-hacks/',
+    '/cheats/lite/': '/products/overwatch-2-hacks/lite/',
+    '/cheats/pro/': '/products/overwatch-2-hacks/pro/',
+    '/cheats/elite/': '/products/overwatch-2-hacks/elite/',
+    '/cheats/compare/': '/blog/overwatch-2-lite-vs-pro/',
     '/contact/': '/support/',
   },
   compressHTML: true,

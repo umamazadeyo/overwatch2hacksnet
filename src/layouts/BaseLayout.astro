@@ -12,6 +12,7 @@ import {
   GA_MEASUREMENT_ID,
   absoluteAssetUrl,
 } from '../config/seo';
+import { SITE_FAVICON } from '../data/siteImages';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import JsonLd from '../components/JsonLd.astro';
@@ -79,11 +80,9 @@ const robotsContent = noindex
     />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
     <link rel="manifest" href="/site.webmanifest" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href={SITE_FAVICON} />
+    <link rel="shortcut icon" href={SITE_FAVICON} />
+    <link rel="apple-touch-icon" href={SITE_FAVICON} />
 
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
